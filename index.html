@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>旅のしおり</title>
+<meta property="og:title" content="旅のしおり">
+<meta property="og:description" content="合言葉を入れると開きます">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23161616'/><text x='50' y='74' font-size='62' text-anchor='middle' fill='%23ffb62e'>旅</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap">
+<link rel="stylesheet" href="style.css?v=86b50a37">
+</head>
+<body>
+<form class="lock" id="lock" hidden>
+  <h1>旅のしおり</h1>
+  <label for="pw">グループLINEで届いた合言葉を入れてください。次からは入れなくても開きます。</label>
+  <input id="pw" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+  <p class="err" id="lock-err" role="alert"></p>
+  <button class="btn" type="submit">開く</button>
+</form>
+<noscript>このページはJavaScriptを有効にして開いてください。</noscript>
+<script src="lock.js?v=5e66aead"></script>
+</body>
+</html>
