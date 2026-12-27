@@ -204,3 +204,5 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 @media(min-width:1000px){.bar{justify-content:flex-end}}
 .tag.plan{background:var(--plate);color:var(--led)}.areasel{display:flex;align-items:center;gap:10px;font-weight:700;margin-top:10px;max-width:420px}.areasel select{flex:1;min-height:44px}
 .fair{margin-top:8px}.fair summary{cursor:pointer;font-weight:700;color:var(--jade);min-height:44px;display:flex;align-items:center}.fair ul{margin-left:1.2em;list-style:disc}.fair li{margin-bottom:6px}
+.kick{font-size:14px;font-weight:700;color:var(--jade);margin:6px 0 0}.eat{grid-column:1/-1;font-size:16.5px;color:var(--jade);margin:8px 0 0}.food1 h3 small{display:block;font-size:14px;font-weight:500;color:var(--sub)}
+.nr span{min-width:0;flex:1}.nr small{display:block}
