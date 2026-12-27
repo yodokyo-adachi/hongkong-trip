@@ -190,3 +190,17 @@ footer summary{min-height:40px;cursor:pointer}
 ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spacing:0;color:inherit;opacity:.85;line-height:1.2}
 #share-url{width:100%;min-height:44px;margin-top:4px;padding:8px 10px;font-size:14px;color:inherit;background:var(--bg);border:1px solid var(--sub);border-radius:10px}
 .wish{margin:8px 0}.wish .wl{font-weight:700;margin:8px 0 4px}.wish summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--jade)}.say .lk{background:var(--card)}
+
+/* 柱と「寄れたら」、反応ボタン */
+.tag.done{background:var(--jade);color:var(--card)}.tag.draft{background:transparent;border:1.5px dashed var(--sub);color:var(--sub);padding:1px 7px}
+.near{margin:10px 0 4px;padding-left:12px;border-left:3px dotted var(--jade)}.near h4{font-size:14px;color:var(--jade);margin-bottom:6px}
+.nr{display:flex;align-items:center;gap:11px;width:100%;min-height:60px;text-align:left;padding:6px;margin-bottom:6px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:inherit}
+.nr .ph,.nr .ph img{width:72px;height:52px;min-height:0;border-radius:7px;font-size:24px;flex:none;object-fit:cover}.nr b{font-size:15px;display:block;line-height:1.5}.nr small{color:var(--sub);font-size:13px}
+.vote{display:flex;gap:8px;margin:8px 0 4px}.vote .btn{flex:1;white-space:nowrap}.vote .btn+.btn{flex:0 0 104px}
+.votes{font-size:14px}.solo{font-size:14.5px;font-weight:700;color:var(--jade)}
+.free ul{margin:6px 0 0 1.2em;list-style:disc}.tl .free li{padding:0;position:static;font-size:14.5px}.tl .free li::before{display:none}
+.rank{list-style:none;margin:4px 0 12px}.rank li{border-bottom:1px solid var(--line)}.rank button{display:flex;width:100%;min-height:48px;padding:7px 0;text-align:left;align-items:center;color:inherit;font-size:15px}.rank small{display:block;color:var(--sub);font-size:13px}
+#rank h4{color:var(--jade);margin-top:8px}#sideplan .rank li{display:block;padding:0}
+@media(min-width:1000px){.bar{justify-content:flex-end}}
+.tag.plan{background:var(--plate);color:var(--led)}.areasel{display:flex;align-items:center;gap:10px;font-weight:700;margin-top:10px;max-width:420px}.areasel select{flex:1;min-height:44px}
+.fair{margin-top:8px}.fair summary{cursor:pointer;font-weight:700;color:var(--jade);min-height:44px;display:flex;align-items:center}.fair ul{margin-left:1.2em;list-style:disc}.fair li{margin-bottom:6px}
