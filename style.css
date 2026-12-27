@@ -211,3 +211,7 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 .read{list-style:none;margin-left:0!important}.read a{display:block;padding:8px 0 0;font-weight:700;color:var(--jade)}.read small{display:block;color:var(--sub);font-size:13.5px}
 .doc ol{margin-left:1.35em}.doc ol li{margin:4px 0}.doc table th{white-space:nowrap}#local .doc li a{color:var(--jade)}
 @media(max-width:767px){.tabs button{font-size:11px;white-space:nowrap;min-width:0}}
+
+.plug{display:block;width:100%;max-width:360px;margin:12px auto;color:var(--jade)}
+.doc ul.ck{list-style:"☐ "}.doc ul.ck li{padding-left:.2em;margin:6px 0}
+#lseg button{padding:4px 2px;white-space:nowrap}
