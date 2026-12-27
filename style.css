@@ -218,3 +218,4 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 
 /* ホテルの別案 */
 .cmp{min-width:0;table-layout:fixed}.cmp tr>:first-child{width:24%}.cmp th{white-space:normal!important}.cmp td,.cmp th{vertical-align:top;overflow-wrap:anywhere}.cmp small{color:var(--sub);font-weight:400}#hotel2{margin-bottom:20px}
+.cmp.price tr>:first-child{width:36%}.cmp.price td{white-space:nowrap}
