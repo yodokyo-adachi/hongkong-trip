@@ -234,3 +234,9 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 .wn{font-weight:700;color:var(--jade);text-align:left;text-decoration:underline;text-underline-offset:3px;min-height:32px}
 .cand .wn{margin-right:12px;min-height:36px}
 .ppl{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.ppl span,.ppl em{font-size:13px;font-weight:700;font-style:normal;border-radius:6px;padding:1px 8px;background:var(--gold);color:var(--gold-ink)}.ppl em{background:var(--jade);color:var(--card)}
+
+/* 食べ物のカード */
+.tp{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;margin:3px 6px 3px 0;background:var(--jade-soft);color:var(--jade)}.tp.area{background:var(--gold);color:var(--gold-ink)}.tp.shop{background:#7a2e8e;color:#fff}
+.nr i{font-style:normal;font-size:22px;color:var(--jade);padding:0 8px}.nr>span:first-child{padding-left:8px}.ws .nr{margin-top:8px}.ws .kick{margin:0}
+#dlg h4{margin:16px 0 4px;font-size:16.5px;color:var(--jade)}#dlg .wh{margin:0 0 6px 1.25em}#dlg .wh li{margin:5px 0}.df .lk{margin:4px 0 0;display:flex;width:fit-content}
+.tp{width:fit-content;flex:none}
