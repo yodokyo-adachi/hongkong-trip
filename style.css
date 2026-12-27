@@ -242,3 +242,5 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 .tp{width:fit-content;flex:none}
 
 #dlg .names+.acts .btn{width:100%}#dlg .btn:disabled{opacity:.5}#dlg h3:focus{outline:0}
+
+.spot .in .vote{flex:none}.vote .btn{white-space:normal}
