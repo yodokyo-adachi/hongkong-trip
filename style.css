@@ -215,3 +215,6 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 .plug{display:block;width:100%;max-width:360px;margin:12px auto;color:var(--jade)}
 .doc ul.ck{list-style:"☐ "}.doc ul.ck li{padding-left:.2em;margin:6px 0}
 #lseg button{padding:4px 2px;white-space:nowrap}
+
+/* ホテルの別案 */
+.cmp{min-width:0;table-layout:fixed}.cmp tr>:first-child{width:24%}.cmp th{white-space:normal!important}.cmp td,.cmp th{vertical-align:top;overflow-wrap:anywhere}.cmp small{color:var(--sub);font-weight:400}#hotel2{margin-bottom:20px}
