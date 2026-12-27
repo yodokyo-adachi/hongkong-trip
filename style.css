@@ -85,7 +85,7 @@ main{max-width:1240px;margin:auto;padding:14px 14px 30px}
 .free{background:var(--gold);color:var(--gold-ink);border-radius:12px;padding:12px 14px;margin-top:4px}
 .free h3{font-size:17px}.free p{font-size:14.5px}
 
-/* えらぶ */
+/* さがす */
 h2.big{font-size:23px;margin:10px 0 4px}
 .lead{font-size:15px;color:var(--sub);margin-bottom:8px}
 .filters{display:flex;gap:7px;overflow-x:auto;padding:4px 14px 8px;margin:0 -14px;scrollbar-width:none}
@@ -100,12 +100,8 @@ h2.big{font-size:23px;margin:10px 0 4px}
 .spot .in{flex:1;display:flex;flex-direction:column}
 .spot .acts{margin-top:auto;padding-top:10px}
 .spot .btn{flex:1;padding:8px 6px;white-space:nowrap}
-.area{font-size:19px;margin:24px 0 8px;grid-column:1/-1;border-bottom:3px solid var(--jade);padding-bottom:3px}
-.area small{font-size:13.5px;font-weight:500;color:var(--sub);display:block}
-.mini{position:fixed;z-index:35;left:10px;right:10px;bottom:calc(70px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;background:var(--plate);color:#fff;border-radius:14px;padding:8px 8px 8px 14px;font-size:14px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.35)}
-.mini b{color:var(--led)}.mini div{flex:1}
-.mini .btn{background:var(--led);color:#1a1200}
-#sideplan{display:none}
+h3.area{font-size:19px;margin:24px 0 8px;grid-column:1/-1;border-bottom:3px solid var(--jade);padding-bottom:3px}
+h3.area small{font-size:13.5px;font-weight:500;color:var(--sub);display:block}
 
 /* くわしく */
 dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;max-height:92dvh;border-radius:18px 18px 0 0;background:var(--card);color:var(--ink);overflow:auto}
@@ -118,7 +114,7 @@ dt{color:var(--sub);font-weight:700}
 .pick{width:100%;min-height:46px;border:2px solid var(--line);border-radius:10px;background:var(--bg);padding:6px 10px;font-size:16px}
 .tips{margin:8px 0 0 1.2em;font-size:15px}
 
-/* 特集・声・計画 */
+/* 読みもの・声 */
 .doc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow:hidden}
 .doc>img{width:calc(100% + 32px);max-width:none;margin:-16px -16px 14px;aspect-ratio:16/9;object-fit:cover}
 .doc h3{font-size:20px;line-height:1.4;margin-bottom:6px}
@@ -156,29 +152,17 @@ footer summary{min-height:40px;cursor:pointer}
   .tl li,.day>header{break-inside:avoid}.day>header{break-after:avoid}
   .tl .card:not(.noimg){display:grid;grid-template-columns:210px 1fr}
   .tl .card:not(.noimg) .ph{aspect-ratio:auto;min-height:170px}.tl .card:not(.noimg) .ph img{position:absolute;inset:0}
-  #pick .cols{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:28px;align-items:start}
-  #sideplan{display:block;position:sticky;top:70px;max-height:calc(100vh - 86px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-  #sideplan h3{font-size:18px}#sideplan h4{margin:12px 0 2px;color:var(--jade)}
-  #sideplan li{list-style:none;font-size:14.5px;padding:3px 0;border-bottom:1px dashed var(--line);display:flex;gap:9px}
-  #sideplan li b{font-variant-numeric:tabular-nums}
   .filters{flex-wrap:wrap;margin:0;padding:4px 0 8px}
-  .mini{display:none}
   dialog{margin:auto;border-radius:18px}
   .two{columns:2;column-gap:22px}.two .doc{break-inside:avoid;margin:0 0 20px}
   .toast{bottom:30px}
 }
 @media (min-width:1180px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media print{.tabs,.bar,.mini,.acts{display:none!important}}
+@media print{.tabs,.bar,.acts{display:none!important}}
 
 /* 投稿 */
-#post fieldset,#share fieldset{border:0;margin:6px 0 12px}#post legend,#share legend{font-weight:700}
 .names{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
-.names input{position:absolute;opacity:0}
-.names span{display:flex;align-items:center;min-height:44px;padding:0 15px;border:2px solid var(--line);border-radius:10px;font-weight:700;cursor:pointer}
-.names input:checked+span{background:var(--jade);border-color:var(--jade);color:var(--card)}
-.names input:focus-visible+span{outline:3px solid var(--led);outline-offset:2px}
 #post textarea{display:block;width:100%;margin:5px 0 10px;padding:10px 12px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--sub);border-radius:10px}
-#post-plan{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}#post-plan input{width:22px;height:22px;flex:none;margin-top:3px}#post-plan small{display:block;color:var(--sub);font-size:14px}
 #post .btn{width:100%}
 /* 合言葉 */
 .lock{max-width:400px;margin:18vh auto 0;padding:0 20px}
@@ -188,7 +172,6 @@ footer summary{min-height:40px;cursor:pointer}
 
 /* 読み仮名・共有 */
 ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spacing:0;color:inherit;opacity:.85;line-height:1.2}
-#share-url{width:100%;min-height:44px;margin-top:4px;padding:8px 10px;font-size:14px;color:inherit;background:var(--bg);border:1px solid var(--sub);border-radius:10px}
 .wish{margin:8px 0}.wish .wl{font-weight:700;margin:8px 0 4px}.wish summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--jade)}.say .lk{background:var(--card)}
 
 /* 柱と「寄れたら」、反応ボタン */
@@ -199,32 +182,30 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 .vote{display:flex;gap:8px;margin:8px 0 4px}.vote .btn{flex:1;white-space:nowrap}.vote .btn+.btn{flex:0 0 104px}
 .votes{font-size:14px}.solo{font-size:14.5px;font-weight:700;color:var(--jade)}
 .free ul{margin:6px 0 0 1.2em;list-style:disc}.tl .free li{padding:0;position:static;font-size:14.5px}.tl .free li::before{display:none}
-.rank{list-style:none;margin:4px 0 12px}.rank li{border-bottom:1px solid var(--line)}.rank button{display:flex;width:100%;min-height:48px;padding:7px 0;text-align:left;align-items:center;color:inherit;font-size:15px}.rank small{display:block;color:var(--sub);font-size:13px}
-#rank h4{color:var(--jade);margin-top:8px}#sideplan .rank li{display:block;padding:0}
-@media(min-width:1000px){.bar{justify-content:flex-end}}
+
 .tag.plan{background:var(--plate);color:var(--led)}.areasel{display:flex;align-items:center;gap:10px;font-weight:700;margin-top:10px;max-width:420px}.areasel select{flex:1;min-height:44px}
 .fair{margin-top:8px}.fair summary{cursor:pointer;font-weight:700;color:var(--jade);min-height:44px;display:flex;align-items:center}.fair ul{margin-left:1.2em;list-style:disc}.fair li{margin-bottom:6px}
 .kick{font-size:14px;font-weight:700;color:var(--jade);margin:6px 0 0}.eat{grid-column:1/-1;font-size:16.5px;color:var(--jade);margin:8px 0 0}.food1 h3 small{display:block;font-size:14px;font-weight:500;color:var(--sub)}
 .nr span{min-width:0;flex:1}.nr small{display:block}
 
-/* 現地メモ */
+/* 準備 */
 .read{list-style:none;margin-left:0!important}.read a{display:block;padding:8px 0 0;font-weight:700;color:var(--jade)}.read small{display:block;color:var(--sub);font-size:13.5px}
-.doc ol{margin-left:1.35em}.doc ol li{margin:4px 0}.doc table th{white-space:nowrap}#local .doc li a{color:var(--jade)}
+.doc ol{margin-left:1.35em}.doc ol li{margin:4px 0}.doc table th{white-space:nowrap}#junbi .doc li a{color:var(--jade)}
 @media(max-width:767px){.tabs button{font-size:11px;white-space:nowrap;min-width:0}}
 
 .plug{display:block;width:100%;max-width:360px;margin:12px auto;color:var(--jade)}
 .doc ul.ck{list-style:"☐ "}.doc ul.ck li{padding-left:.2em;margin:6px 0}
-#lseg button{padding:4px 2px;white-space:nowrap}
+.bar .seg button{padding:4px 2px;white-space:nowrap}
 
 /* ホテルの別案 */
-.cmp{min-width:0;table-layout:fixed}.cmp tr>:first-child{width:24%}.cmp th{white-space:normal!important}.cmp td,.cmp th{vertical-align:top;overflow-wrap:anywhere}.cmp small{color:var(--sub);font-weight:400}#hotel2{margin-bottom:20px}
+.cmp{min-width:0;table-layout:fixed}.cmp tr>:first-child{width:24%}.cmp th{white-space:normal!important}.cmp td,.cmp th{vertical-align:top;overflow-wrap:anywhere}.cmp small{color:var(--sub);font-weight:400}
 .cmp.price tr>:first-child{width:36%}.cmp.price td{white-space:nowrap}
 
 /* リンクをコピー */
 .ln{display:inline-grid;place-items:center;width:44px;height:44px;margin:-10px 0;vertical-align:middle;font-size:15px;opacity:.55;flex:none}
 .ln:hover,.ln:focus-visible{opacity:1}.day>header .ln{margin-left:auto}
 
-.food1>.ph{width:auto;margin:-16px -16px 12px;border-radius:12px 12px 0 0;overflow:hidden;aspect-ratio:2/1}.at{margin-top:6px}.atshop{margin:14px 0 0;font-size:16.5px;color:var(--jade)}.voice .nr{margin-top:8px}
+.at{margin-top:6px}.atshop{margin:14px 0 0;font-size:16.5px;color:var(--jade)}.voice .nr{margin-top:8px}
 
 /* みんなの希望 */
 .seg small{font-size:12px;font-weight:600;margin-left:5px;opacity:.75}.sample{background:var(--gold)}.sample b{color:var(--gold-ink)}
@@ -246,3 +227,5 @@ ruby{ruby-align:center}rt{font-size:max(.58em,10px);font-weight:600;letter-spaci
 .spot .in .vote{flex:none}.vote .btn{white-space:normal}
 
 .toast button{display:block;min-height:40px;margin-top:2px;font-weight:700;color:var(--led);text-decoration:underline;text-underline-offset:3px}
+
+.bar .seg{max-width:560px;flex:1}main>section>h2.big .ln{margin:-10px 0}
